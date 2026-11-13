@@ -1,5 +1,37 @@
 # Identity Governance & RBAC
 
+```mermaid
+flowchart TD
+
+    Traveler([Traveler])
+
+    Traveler --> Council[PRANCING-PONY<br>Council Requests]
+
+    Council --> WhiteCouncil[WHITE-COUNCIL<br>Identity Governance]
+
+    WhiteCouncil --> MinasTirith[MINAS-TIRITH<br>Realm Directory]
+
+    MinasTirith <-- Replication --> Osgiliath[OSGILIATH<br>Backup Directory]
+
+    MinasTirith --> Rivendell[RIVENDELL<br>Authentication Gateway]
+
+    Rivendell --> Applications[Kingdom Applications]
+
+    Applications --> Palantir[PALANTIR<br>The Seeing Stone]
+
+    MinasTirith --> Palantir
+    Rivendell --> Palantir
+
+    Moria[MORIA<br>Vault of Secrets]
+
+    Moria --> MinasTirith
+    Moria --> Rivendell
+    Moria --> WhiteCouncil
+```
+
+
+
+
 ## 🌍 Access Tiers
 
 | Tier | Role | Purpose |
@@ -218,6 +250,10 @@ SG_APP_RIV_ADMIN
 
 ---
 
+
+
+
+
 ## 🧙 Governance Principles
 
 - Access is granted through Roles, not individual permissions.
@@ -232,3 +268,6 @@ SG_APP_RIV_ADMIN
 > One Identity to Rule Them All.
 >
 > The right people should have the right access to the right resources at the right time, for the right reason.
+
+
+

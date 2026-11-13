@@ -267,7 +267,7 @@ SG_APP_RIV_ADMIN
 
 > One Identity to Rule Them All.
 >
-> The right people should have the right access to the right resources at the right time, for the right reason.
+> Even the smallest person can change the course of history.
 
 
 

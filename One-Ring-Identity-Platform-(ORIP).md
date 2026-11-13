@@ -20,3 +20,34 @@ The platform is built around a fictional Middle-earth organization and serves as
 * Security Monitoring and Auditing
 * Service Request Automation
 
+***
+
+# Environment
+
+Domain: middleearth.local
+
+Hypervisor: Microsoft Hyper-V
+
+Current Release: ORIP v0.1
+
+
+***
+
+# Core Components
+
+
+
+
+***
+# Current Status
+
+Phase 1: Infrastructure Foundation
+* Hyper-V Deployment
+* Domain Services
+* Network Architecture
+* Server Baseline Configuration
+
+
+
+
+

@@ -36,13 +36,13 @@ Current Release: ORIP v0.1
 # Core Components
 
 System
-MINAS-TIRITH - Active Directory & DNS
-OSGILIATH - Redundant Domain Controller
-RIVENDELL - Identity Provider
-WHITE-COUNCIL - Identity Governance
-PRANCING-PONY - Service Management
-PALANTIR - Security Operations
-MORIA - Secrets Management
+* MINAS-TIRITH - Active Directory & DNS
+* OSGILIATH - Redundant Domain Controller
+* RIVENDELL - Identity Provider
+* WHITE-COUNCIL - Identity Governance
+* PRANCING-PONY - Service Management
+* PALANTIR - Security Operations
+* MORIA - Secrets Management
 
 
 ***

@@ -108,23 +108,42 @@ One Ring Identity Platform (ORIP) is a Lord of the Rings themed enterprise Ident
 
 # 🚀 Current Phase
 
-**Phase 1: Infrastructure Foundation**
+## Phase 2: Identity Administration & RBAC
+
+### Completed
+
+- [x] Hyper-V Deployment
+- [x] Virtual Network Configuration
+- [x] MINAS-TIRITH Build
+- [x] Active Directory Forest Deployment
+- [x] Organizational Unit Design
+- [x] User Population
+- [x] Security Group Framework
 
 ### In Progress
 
-- [ ] Hyper-V Deployment
-- [ ] Virtual Network Configuration
-- [ ] MINAS-TIRITH Build
-- [ ] Active Directory Forest Deployment
+- [ ] Role Assignment
+- [ ] RBAC Implementation
+- [ ] ME-FS01 Deployment
+- [ ] AGDLP Design
 
 ### Upcoming
 
-- [ ] OSGILIATH Deployment
 - [ ] Keycloak Deployment
-- [ ] GLPI Deployment
 - [ ] MidPoint Deployment
-
+- [ ] GLPI Deployment
 ---
+
+## Planned Infrastructure Expansion
+
+| Hostname | Role |
+|-----------|-----------|
+| ME-FS01 | File Services |
+| MORDOR-RED01 | Adversary Simulation |
+| PALANTIR | Security Monitoring |
+| WHITE-COUNCIL | Identity Governance |
+| PRANCING-PONY | Service Desk |
+
 
 # 🗺️ Project Roadmap
 

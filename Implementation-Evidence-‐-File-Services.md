@@ -76,12 +76,25 @@ C:\Shares
 \\ME-FS01\Gondor
 
 \\ME-FS01\Hobbiton
+
+\\ME-FS01\Mordor
+
+\\ME-FS01\Rivendell
+
 ```
 
 ### Evidence
 
-[Insert Screenshot]
+<img width="544" height="271" alt="SMB" src="https://github.com/user-attachments/assets/cc5a62b3-5d6a-4728-84bd-4245c0b96361" />
 
+### Purpose
+
+These shares serve as protected resources to demonstrate
+* RBAC
+* AGDLP
+* NTFS permissions
+* Resource authorization
+* Identity Governance
 ---
 
 ## Resource Groups

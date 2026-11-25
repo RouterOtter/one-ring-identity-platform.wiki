@@ -28,9 +28,7 @@ AGDLP Demonstration Platform
 middleearth.local
 ```
 
-### Evidence
 
-[Insert Screenshot]
 
 ---
 
@@ -42,9 +40,6 @@ middleearth.local
 FS-FileServer
 ```
 
-### Evidence
-
-[Insert Screenshot]
 
 ---
 

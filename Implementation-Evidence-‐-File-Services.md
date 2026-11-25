@@ -114,6 +114,9 @@ DL_FS_HOBBITON_RO
 
 ---
 
+<img width="1213" height="600" alt="perms" src="https://github.com/user-attachments/assets/8cd90af8-205f-4e17-a0fd-0adfff452f31" />
+<img width="354" height="380" alt="image" src="https://github.com/user-attachments/assets/4c9a6141-fc02-4c74-858e-1ef1e2412223" />
+
 ## Future AGDLP Validation
 
 ```text
